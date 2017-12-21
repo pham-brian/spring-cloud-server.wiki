@@ -12,7 +12,7 @@ Spring Cloud Config provides server and client-side support for externalized con
 # Set up spring-cloud-server in your local
 update file application.yml with these config:
 
-spring.cloud.config.server.git.uri: point to remote git repo (operr-v3-configure)
+spring.cloud.config.server.git.uri: point to remote git repo
 
 spring.cloud.config.server.git.username: github account
 
