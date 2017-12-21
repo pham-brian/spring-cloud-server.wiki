@@ -5,7 +5,7 @@ Spring Cloud Config provides server and client-side support for externalized con
 ![Spring cloud config](https://github.com/pham-brian/images/blob/master/scc-standalone-setup.png)
 ![integrate with eureka](https://github.com/pham-brian/images/blob/master/spring%20cloud%20service%20and%20eureka.png)
 
-* spring-cloud-server works as Spring Cloud Config server
+* [spring-cloud-server](https://github.com/pham-brian/spring-cloud-server)  works as Spring Cloud Config server
 * configuration-repo works as remote git repo to store all configuration
 * other micro-services works as Spring Cloud Config clients, and we don't need to maintain configuration in micro-service project (*.properties, .yml) anymore.
 
